@@ -1,12 +1,18 @@
+<div align="center">
+
 # 📜 poetry — كلمة من القلب
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+
+[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-Open-2ea44f?style=for-the-badge)](https://ahmadkaddah.github.io/poetry/)
+
+</div>
+
+---
 
 A page that gives you a new line of poetry or a heartfelt quote at the press of a button.
 
 صفحة بتعطيك بيت شعر أو عبارة من القلب كل ما تضغط الزر.
-
-## Live demo | التجربة المباشرة
-
-👉 https://ahmadkaddah.github.io/poetry/
 
 ## Features | المميزات
 
@@ -20,12 +26,12 @@ A page that gives you a new line of poetry or a heartfelt quote at the press of 
 
 ## Built with | التقنيات المستخدمة
 
-- HTML
-- CSS
-- JavaScript
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
-## Run locally | التشغيل محلياً
+---
 
-Open `index.html` in your browser.
+<div align="center">
 
-افتح ملف `index.html` في المتصفح.
+Made by [Ahmad Kaddah](https://github.com/ahmadkaddah) ✨
+
+</div>
